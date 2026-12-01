@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T18:41:22.568Z",
+  "generated_at": "2026-12-01T06:41:24.738Z",
   "plan_version": 3,
   "plan_sha256": "3c5dda5557129bccea2c6dc7068b4f001f5de3b38485187c21594189a0b002db",
-  "correlation_id": "b49e95dd-516f-4681-8061-ad8ccf20c82b",
+  "correlation_id": "fc94a1c4-5248-4824-b28f-33f88ac7221e",
   "project_id": "9424aa6e-f754-521a-ace7-ae17fb2a5ff4",
   "truth_revision": null,
   "files": [
@@ -28,11 +28,11 @@
     },
     {
       "path": "docs/agent/README.md",
-      "sha256": "d505a1cb65080cccaeb1309179099c72bafbb60f86b4ad28d71e5293c4d79826"
+      "sha256": "89b28fe8d4a1d34eff55ce90c9ce81863dbdfc8ff531bd0416e3cb33fca4f3c7"
     },
     {
       "path": "docs/agent/capability.md",
-      "sha256": "21c003d5fa56a4da809ffc5deacbc557aa692ae7518e59feae278010d1836263"
+      "sha256": "d7ec1514ca7fb208eca7ff54fa676950317919248b974f38bee5bfc925f97911"
     },
     {
       "path": "docs/stories/platform.CAP.agent_behavior_safety_watch.md",
@@ -304,7 +304,7 @@
     },
     {
       "path": ".colaberry/agent-domain.json",
-      "sha256": "0c9963f79cfed8f041786f3d93f6070597f7a166baf06a89065891f38c127e53"
+      "sha256": "41640028e2f9316ec21152b7a35dcb455b4d5db5e21cbd9d588e92f3ec8229e2"
     },
     {
       "path": "docs/stories/STORY-000.md",
