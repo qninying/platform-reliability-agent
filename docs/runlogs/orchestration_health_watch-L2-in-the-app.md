@@ -112,3 +112,16 @@ A.M. reviewed the second attempt and confirmed the six gaps above as step 2's re
   date, not as an unexplained failure.
 
 Next: step 3. The tool request filed on 23 Nov is open and waiting for a decision in the product.
+
+### Request record closed, 30 Nov; re-check, 1 Dec
+
+The view-only request's record moved from submitted to **approved** (A.M., 30 Nov, 11:04:41 PM CT). This formally records
+the 24 Nov answer above. Re-checked on 1 Dec, product only:
+
+| Screen | Result |
+|---|---|
+| System > Orchestration Health | **Opens, read-only.** 65/100, scanned 2 minutes earlier. 1669 enrollments (1602 on 24 Nov), 2 findings (1 critical, 1 warning). Build sync now 30 of 44 projects with no push in 14 days. Gaps 1 to 6 above are unchanged. The page has a Refresh button; I did not click it. |
+| `/admin/workforce` (AI Organization) | **Not granted, by design.** After a fresh sign-in it returns to the dashboard, with no "No Access" message. The platform team left it out of this grant because that page is not view-only today. The agent half stays with PlatformDomainAgent, as reviewed on 24 Nov. |
+
+One small finding: the approved record does not say that one of the two requested screens was left out, or why. A builder
+reading only the record would expect both screens to open.
