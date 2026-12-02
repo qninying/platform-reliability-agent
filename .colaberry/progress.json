@@ -1235,21 +1235,23 @@
       "criteria": [
         {
           "text": "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not.",
-          "passed": false
+          "passed": true
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "docs/runlogs/orchestration_health_watch-L3-tool-request.md"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Tool request read_curriculum_health_snapshots filed 23 Nov, approved by A.M. in the product on 1 Dec, 4:34:38 PM CT. The filed body can't be read back by the builder, so criteria 1 and 2 rest on the filing notes plus the approver's review of the full body; the run log says so. Findings: approved tool request shows title only, no reason field, approval does not say whether the tool exists.",
+      "updated_at": "2026-12-02",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
