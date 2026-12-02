@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 64,
-    "stories_verified": 57,
+    "stories_verified": 59,
     "stories_submitted": 0,
-    "stories_in_progress": 7,
+    "stories_in_progress": 5,
     "stories_not_started": 0,
     "criteria_total": 94,
-    "criteria_passed": 80,
-    "points_awarded": 835
+    "criteria_passed": 86,
+    "points_awarded": 861
   },
   "stories": [
     {
@@ -611,7 +611,7 @@
         "verified_at": "2026-11-02T14:55:59.778Z",
         "commit_sha": "279489b8e5b33f8827a26d5cfe8a705725737d3f",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/279489b8e5b33f8827a26d5cfe8a705725737d3f",
-        "commit_at": "2026-11-02T14:55:26Z",
+        "commit_at": "2026-11-04T23:55:46Z",
         "points_awarded": 15,
         "outstanding": []
       }
@@ -1115,19 +1115,15 @@
       "notes": "Chose Scheduler and agent liveness watch (source: research) from the 4-candidate platform list synced 1 Dec. All 4 list entries carry the same source, recorded as a caveat. Why first: only candidate with a product-measured gap confirmed by A.M. (24 Nov). Front door: partly, matched System > Platform Operations Fleet tab (/admin/system/operations) and cronHealthAlertService; rechecked 2 Dec 8:44 AM (130 timers, 91 watched by nothing).",
       "updated_at": "2026-12-02",
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "The choice is written down with one paragraph saying why this one before the other three.",
-          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
-        ]
+        "verified_at": "2026-12-02T14:46:51.267Z",
+        "commit_sha": "e046a3a0c8cce6d971bc7fb3239b0f97f512fca8",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/e046a3a0c8cce6d971bc7fb3239b0f97f512fca8",
+        "commit_at": "2026-12-02T14:46:28Z",
+        "points_awarded": 13,
+        "outstanding": []
       }
     },
     {
@@ -1255,19 +1251,15 @@
       "notes": "Tool request read_curriculum_health_snapshots filed 23 Nov, approved by A.M. in the product on 1 Dec, 4:34:38 PM CT. The filed body can't be read back by the builder, so criteria 1 and 2 rest on the filing notes plus the approver's review of the full body; the run log says so. Findings: approved tool request shows title only, no reason field, approval does not say whether the tool exists.",
       "updated_at": "2026-12-02",
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ]
+        "verified_at": "2026-12-02T14:16:21.826Z",
+        "commit_sha": "2b2bf89ced9536e66f089b079ef2ed60422ddcf5",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/2b2bf89ced9536e66f089b079ef2ed60422ddcf5",
+        "commit_at": "2026-12-02T14:15:55Z",
+        "points_awarded": 13,
+        "outstanding": []
       }
     },
     {
@@ -2338,7 +2330,7 @@
         "verified_at": "2026-11-03T01:08:33.846Z",
         "commit_sha": "be7079d9d1cba875d2670148f7b125b39ab4c8fe",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/be7079d9d1cba875d2670148f7b125b39ab4c8fe",
-        "commit_at": "2026-11-02T19:38:04Z",
+        "commit_at": "2026-11-03T01:01:40Z",
         "points_awarded": 15,
         "outstanding": []
       }

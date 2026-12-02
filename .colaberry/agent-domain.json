@@ -1596,6 +1596,15 @@
         "requested_at": "2026-11-23T19:17:31.675Z",
         "approved_at": "2026-12-01T22:34:38.199Z",
         "declined_reason": null
+      },
+      {
+        "id": "ed51be40-843a-4223-b136-0bd69d7f613b",
+        "kind": "change",
+        "title": "Name a run approver for the curriculum health scan, and say when the tool build starts",
+        "status": "submitted",
+        "requested_at": "2026-12-02T14:31:52.796Z",
+        "approved_at": null,
+        "declined_reason": null
       }
     ],
     "pending": 0
@@ -1606,9 +1615,9 @@
     "summary": {
       "stories": 64,
       "checked": 64,
-      "verified": 57,
-      "awaiting_criteria": 7,
-      "outstanding_criteria": 14
+      "verified": 59,
+      "awaiting_criteria": 5,
+      "outstanding_criteria": 8
     },
     "stories": [
       {
@@ -1834,7 +1843,7 @@
         "criteria_total": 1,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "279489b8e5b33f8827a26d5cfe8a705725737d3f"
+        "commit_sha": "af4740161759074c6cabea98d3c6243ddc9f815d"
       },
       {
         "story_id": "platform.CAP.deploy_verification_evidence",
@@ -2010,21 +2019,14 @@
       {
         "story_id": "platform.CAP.orchestration_health_watch.L0-CHOOSE",
         "title": "Curriculum content health scan · 0.1 · pick one from the list",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.orchestration_health_watch.L0-CHOOSE and changes a file. Commit your work with a `Story: platform.CAP.orchestration_health_watch.L0-CHOOSE` trailer (or platform.CAP.orchestration_health_watch.L0-CHOOSE in the subject line) and push."
-        ],
-        "outstanding": [
-          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "The choice is written down with one paragraph saying why this one before the other three.",
-          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "e046a3a0c8cce6d971bc7fb3239b0f97f512fca8"
       },
       {
         "story_id": "platform.CAP.orchestration_health_watch.L0-SCOPE-SHEET",
@@ -2065,26 +2067,19 @@
       {
         "story_id": "platform.CAP.orchestration_health_watch.L3-TOOL-REQUEST",
         "title": "Curriculum content health scan · 3 · request the tool",
-        "status": "not_started",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.orchestration_health_watch.L3-TOOL-REQUEST and changes a file. Commit your work with a `Story: platform.CAP.orchestration_health_watch.L3-TOOL-REQUEST` trailer (or platform.CAP.orchestration_health_watch.L3-TOOL-REQUEST in the subject line) and push."
-        ],
-        "outstanding": [
-          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "2b2bf89ced9536e66f089b079ef2ed60422ddcf5"
       },
       {
         "story_id": "platform.CAP.orchestration_health_watch.L4-AGENT-WATCHED",
         "title": "Curriculum content health scan · 4 · agent does it, watched",
-        "status": "not_started",
+        "status": "in_progress",
         "verification_state": "in_progress",
         "verified": false,
         "criteria_passed": 0,
@@ -2475,7 +2470,7 @@
         "criteria_total": 6,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": "1bcb85d237c9393dd83e3ebf8d37a8753aa73252"
+        "commit_sha": "a3b65555a3f6cd1df4a4910fd4221fe1aa5538e8"
       }
     ]
   },
