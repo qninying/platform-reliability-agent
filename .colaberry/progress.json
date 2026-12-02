@@ -1097,21 +1097,23 @@
       "criteria": [
         {
           "text": "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The choice is written down with one paragraph saying why this one before the other three.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one.",
-          "passed": false
+          "passed": true
         }
       ],
-      "files_touched": [],
+      "files_touched": [
+        "artifacts/capability/scheduler-and-agent-liveness-watch/00-chosen.md"
+      ],
       "tests_added": [],
-      "notes": null,
-      "updated_at": null,
+      "notes": "Chose Scheduler and agent liveness watch (source: research) from the 4-candidate platform list synced 1 Dec. All 4 list entries carry the same source, recorded as a caveat. Why first: only candidate with a product-measured gap confirmed by A.M. (24 Nov). Front door: partly, matched System > Platform Operations Fleet tab (/admin/system/operations) and cronHealthAlertService; rechecked 2 Dec 8:44 AM (130 timers, 91 watched by nothing).",
+      "updated_at": "2026-12-02",
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
