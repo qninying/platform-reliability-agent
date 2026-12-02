@@ -1592,9 +1592,9 @@
         "id": "af260168-998b-477f-b46d-702abcc616e4",
         "kind": "tool",
         "title": "Read-only: return the latest curriculum content health snapshots (score, status, findings, run time)",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-11-23T19:17:31.675Z",
-        "approved_at": null,
+        "approved_at": "2026-12-01T22:34:38.199Z",
         "declined_reason": null
       }
     ],
@@ -2481,18 +2481,71 @@
   },
   "candidates": {
     "known": true,
-    "reason": "No candidates have been put on the list yet for platform. An empty list means nobody has proposed anything, not that nothing qualifies.",
+    "reason": "4 candidates across 1 domain you own.",
     "scoped_to_domains": [
       "platform"
     ],
     "summary": {
-      "candidates": 0,
-      "yours_to_move": 0,
+      "candidates": 4,
+      "yours_to_move": 4,
       "waiting_on_the_owner": 0,
       "finished": 0,
       "cleared_the_gate": 0
     },
-    "candidates": []
+    "candidates": [
+      {
+        "id": "2b3fc440-0e32-4595-98b3-c63a61ad2c2f",
+        "domain_key": "platform",
+        "title": "Orchestration auto-repair",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Orchestration auto-repair\" past the front door and record what the app already does about it, in artifacts/capability/orchestration-auto-repair/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/orchestration-auto-repair/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "e1210cff-bdf7-4ff1-b06c-b134bf4e7b26",
+        "domain_key": "platform",
+        "title": "Runtime threat and access-control watch",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Runtime threat and access-control watch\" past the front door and record what the app already does about it, in artifacts/capability/runtime-threat-and-access-control-watch/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/runtime-threat-and-access-control-watch/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "0e1a953c-45a1-453c-b137-a420b91dd40d",
+        "domain_key": "platform",
+        "title": "Scheduler and agent liveness watch",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Scheduler and agent liveness watch\" past the front door and record what the app already does about it, in artifacts/capability/scheduler-and-agent-liveness-watch/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/scheduler-and-agent-liveness-watch/00-chosen.md",
+        "proven_by_hand_at": null
+      },
+      {
+        "id": "47971c83-9fa9-41b5-812b-9ba4e8f2a9bf",
+        "domain_key": "platform",
+        "title": "Static security posture scanning",
+        "source": "research",
+        "product_state": "unchecked",
+        "stage": "proposed",
+        "turn": "builder",
+        "action": "Run \"Static security posture scanning\" past the front door and record what the app already does about it, in artifacts/capability/static-security-posture-scanning/00-chosen.md.",
+        "blocked_reason": null,
+        "artifact_path": "artifacts/capability/static-security-posture-scanning/00-chosen.md",
+        "proven_by_hand_at": null
+      }
+    ]
   },
   "owed_by_product": {
     "known": true,
