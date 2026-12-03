@@ -1580,6 +1580,24 @@
     "disclosure": "A filed request grants nothing. Status is what a named human decided, and a pending row means nobody has decided yet.",
     "requests": [
       {
+        "id": "2cae71f0-0ba8-46fa-979d-f76173a5a046",
+        "kind": "change",
+        "title": "Ali: give a start date for building the approved read_curriculum_health_snapshots tool",
+        "status": "submitted",
+        "requested_at": "2026-12-03T16:45:34.269Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
+        "id": "502c6135-db34-4430-a641-302cff5d8bed",
+        "kind": "change",
+        "title": "Ali: name the person who approves each run of the curriculum health scan",
+        "status": "submitted",
+        "requested_at": "2026-12-03T16:44:33.231Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
         "id": "64c609ba-ff15-4726-ba97-73af6ccfc0ce",
         "kind": "change",
         "title": "View-only access to Curriculum Health and the Orchestration Health agent page",
