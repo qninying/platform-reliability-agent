@@ -1601,10 +1601,10 @@
         "id": "ed51be40-843a-4223-b136-0bd69d7f613b",
         "kind": "change",
         "title": "Name a run approver for the curriculum health scan, and say when the tool build starts",
-        "status": "submitted",
+        "status": "declined",
         "requested_at": "2026-12-02T14:31:52.796Z",
-        "approved_at": null,
-        "declined_reason": null
+        "approved_at": "2026-12-02T21:26:50.142Z",
+        "declined_reason": "REsubmit under new system"
       }
     ],
     "pending": 0

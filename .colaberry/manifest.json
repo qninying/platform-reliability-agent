@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T14:53:00.340Z",
+  "generated_at": "2026-12-03T00:41:08.000Z",
   "plan_version": 3,
   "plan_sha256": "3c5dda5557129bccea2c6dc7068b4f001f5de3b38485187c21594189a0b002db",
-  "correlation_id": "5e8bed0e-2dd1-4d47-9143-eb0957acdb3b",
+  "correlation_id": "781ea6c1-ba40-41c9-9ee7-904d688a8c97",
   "project_id": "9424aa6e-f754-521a-ace7-ae17fb2a5ff4",
   "truth_revision": null,
   "files": [
@@ -304,7 +304,7 @@
     },
     {
       "path": ".colaberry/agent-domain.json",
-      "sha256": "7758802c29c37908d884586cf56f5ce52dcc729d8682eb74c45f9a58ea3f27ee"
+      "sha256": "16fc08c15f31f7e33c60bd7947fbb143769218aa7908a2f966f33e6f8c38a1d1"
     },
     {
       "path": "docs/stories/STORY-000.md",
