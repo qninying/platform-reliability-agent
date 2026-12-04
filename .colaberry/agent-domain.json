@@ -19,13 +19,15 @@
     "exists": true,
     "agent_id": "6283ca70-bb55-40d3-847e-cb164ee03157",
     "display_name": "Ellis",
-    "enabled": false,
+    "enabled": true,
     "autonomy_level": "observe",
     "autonomy_level_set_at": "2026-10-18T16:08:12.432Z",
     "autonomy_level_source": "auto",
     "autonomy_level_set_by": null,
-    "tools_granted": [],
-    "tools_granted_count": 0
+    "tools_granted": [
+      "read_curriculum_health_snapshots"
+    ],
+    "tools_granted_count": 1
   },
   "capabilities": [
     {
@@ -1583,18 +1585,18 @@
         "id": "2cae71f0-0ba8-46fa-979d-f76173a5a046",
         "kind": "change",
         "title": "Ali: give a start date for building the approved read_curriculum_health_snapshots tool",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-03T16:45:34.269Z",
-        "approved_at": null,
+        "approved_at": "2026-12-03T19:24:45.808Z",
         "declined_reason": null
       },
       {
         "id": "502c6135-db34-4430-a641-302cff5d8bed",
         "kind": "change",
         "title": "Ali: name the person who approves each run of the curriculum health scan",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-03T16:44:33.231Z",
-        "approved_at": null,
+        "approved_at": "2026-12-03T19:24:55.802Z",
         "declined_reason": null
       },
       {
