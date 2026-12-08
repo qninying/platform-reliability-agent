@@ -139,8 +139,11 @@ test('acceptance: trust: no panel shows a number, grant or rung this domain has 
   assert.match(emp, /<td>agent_name<\/td><td>Ellis<\/td>/);
   assert.match(panels(view(page(), REAL, false, snap({ agent: { ...SNAP.agent, display_name: null } })))[0], /Not named on the platform yet <small>\(this repository calls it Ellis; naming it on the portal is pending/);
   assert.match(panels(view(page(), REAL, false, snap({ agent: { ...SNAP.agent, display_name: 'Named' } })))[0], /<td>agent_name<\/td><td>Named<\/td>/);
-  assert.match(emp, /<td>enabled<\/td><td>No<\/td>/);
-  assert.match(emp, /<td>Tools granted<\/td><td>0<\/td>/);
+  // Enabled and the grant count are whatever the platform last synced (Ellis was enabled with one tool on
+  // 2026-12-03), so the page must show exactly the synced values, never a fixed answer.
+  assert.equal(typeof SNAP.agent.enabled, 'boolean');
+  assert.match(emp, new RegExp(`<td>enabled</td><td>${SNAP.agent.enabled ? 'Yes' : 'No'}</td>`));
+  assert.match(emp, new RegExp(`<td>Tools granted</td><td>${SNAP.agent.tools_granted_count}</td>`));
   assert.match(emp, /set automatically, not chosen by a person/);
   assert.match(emp, /Set by whom<\/td><td><span class="blank">Not available: The platform does not store who set/);
   assert.match(panels(html)[5], /agent\.autonomy_level_set_by<\/code> is not recorded by the platform/);
