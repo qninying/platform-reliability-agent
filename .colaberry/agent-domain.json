@@ -1609,12 +1609,30 @@
         "declined_reason": null
       },
       {
+        "id": "aab80456-4458-4db9-9fac-e522eef2e12c",
+        "kind": "change",
+        "title": "Ali: give me view-only access to the Failures tab on Platform Operations and the errors tab",
+        "status": "approved",
+        "requested_at": "2026-12-08T19:44:25.101Z",
+        "approved_at": "2026-12-08T22:48:49.827Z",
+        "declined_reason": null
+      },
+      {
         "id": "af260168-998b-477f-b46d-702abcc616e4",
         "kind": "tool",
         "title": "Read-only: return the latest curriculum content health snapshots (score, status, findings, run time)",
         "status": "approved",
         "requested_at": "2026-11-23T19:17:31.675Z",
         "approved_at": "2026-12-01T22:34:38.199Z",
+        "declined_reason": null
+      },
+      {
+        "id": "d0230108-b1b3-4986-b525-35a9a369db75",
+        "kind": "change",
+        "title": "Ali: add a read-only tool, read_timer_registry_entry: one timer's registry entry and schedule override (Ellis task 1)",
+        "status": "approved",
+        "requested_at": "2026-12-08T19:30:03.662Z",
+        "approved_at": "2026-12-08T21:11:15.649Z",
         "declined_reason": null
       },
       {
@@ -1625,6 +1643,15 @@
         "requested_at": "2026-12-02T14:31:52.796Z",
         "approved_at": "2026-12-02T21:26:50.142Z",
         "declined_reason": "REsubmit under new system"
+      },
+      {
+        "id": "f5383305-0968-43df-95c8-08744ed02bd3",
+        "kind": "change",
+        "title": "Title: Role tab buttons do nothing in Tab Board 1.72.0",
+        "status": "submitted",
+        "requested_at": "2026-12-08T21:09:47.988Z",
+        "approved_at": null,
+        "declined_reason": null
       }
     ],
     "pending": 0
