@@ -25,9 +25,10 @@
     "autonomy_level_source": "auto",
     "autonomy_level_set_by": null,
     "tools_granted": [
-      "read_curriculum_health_snapshots"
+      "read_curriculum_health_snapshots",
+      "read_timer_registry_entry"
     ],
-    "tools_granted_count": 1
+    "tools_granted_count": 2
   },
   "capabilities": [
     {
