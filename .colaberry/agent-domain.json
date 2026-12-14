@@ -1610,6 +1610,15 @@
         "declined_reason": null
       },
       {
+        "id": "9c94b4dd-5813-4738-ae92-7c84ec0b6802",
+        "kind": "change",
+        "title": "Ali: Open the Ellis task 1 story under Scheduler and agent liveness watch",
+        "status": "submitted",
+        "requested_at": "2026-12-14T14:18:37.927Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
         "id": "aab80456-4458-4db9-9fac-e522eef2e12c",
         "kind": "change",
         "title": "Ali: give me view-only access to the Failures tab on Platform Operations and the errors tab",
