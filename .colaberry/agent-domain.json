@@ -1628,6 +1628,15 @@
         "declined_reason": null
       },
       {
+        "id": "aebe6e24-d1bb-4619-99f1-86a7a796a35d",
+        "kind": "change",
+        "title": "Kes: please sign off runs of read_curriculum_health_snapshots so step 4 (R0, watched) can be judged",
+        "status": "submitted",
+        "requested_at": "2026-12-17T00:22:53.575Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
         "id": "af260168-998b-477f-b46d-702abcc616e4",
         "kind": "tool",
         "title": "Read-only: return the latest curriculum content health snapshots (score, status, findings, run time)",
