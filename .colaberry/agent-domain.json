@@ -1631,10 +1631,10 @@
         "id": "aebe6e24-d1bb-4619-99f1-86a7a796a35d",
         "kind": "change",
         "title": "Kes: please sign off runs of read_curriculum_health_snapshots so step 4 (R0, watched) can be judged",
-        "status": "submitted",
+        "status": "declined",
         "requested_at": "2026-12-17T00:22:53.575Z",
-        "approved_at": null,
-        "declined_reason": null
+        "approved_at": "2026-12-17T14:07:21.544Z",
+        "declined_reason": "Not a build: these are sign-off rulings, so there is nothing to change in code. Answers: (1) Yes, use an evidence window of 10 signed-off runs. (2) Yes, for a read-only tool, took effect means the verdict is accepted. (3) Yes, compare against step 1's structure plus step 2's by-hand reading (65/100, 2 findings on 24 Nov). (4) Yes, timestamps are enough for criterion 1 as long as each one points to exactly one scan. Kes will sign off runs in the portal as they come in."
       },
       {
         "id": "af260168-998b-477f-b46d-702abcc616e4",
@@ -1679,7 +1679,7 @@
     "known": true,
     "disclosure": "A criterion counts as passing when it is marked in `.colaberry/progress.json` in this repository. The verifier reads that file on every sync and records what it found. A story showing 0 of N is not a rejection: nothing has been claimed yet.",
     "summary": {
-      "stories": 64,
+      "stories": 71,
       "checked": 64,
       "verified": 59,
       "awaiting_criteria": 5,
@@ -2306,6 +2306,90 @@
         ],
         "outstanding": [],
         "commit_sha": "0af2b51daea0d594d4438684523399c1850cce7c"
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN",
+        "title": "Scheduler and agent liveness watch · 0.3 · waiting on the platform",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L0-CHOOSE",
+        "title": "Scheduler and agent liveness watch · 0.1 · pick one from the list",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET",
+        "title": "Scheduler and agent liveness watch · 0.2 · write the scope sheet",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L1-BY-HAND",
+        "title": "Scheduler and agent liveness watch · 1 · do it by hand",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP",
+        "title": "Scheduler and agent liveness watch · 2 · do it in the app",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST",
+        "title": "Scheduler and agent liveness watch · 3 · request the tool",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED",
+        "title": "Scheduler and agent liveness watch · 4 · agent does it, watched",
+        "status": "not_started",
+        "verification_state": null,
+        "verified": false,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_registration_liveness_probe",
