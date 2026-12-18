@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 71,
-    "stories_verified": 59,
+    "stories_verified": 60,
     "stories_submitted": 0,
-    "stories_in_progress": 5,
-    "stories_not_started": 7,
+    "stories_in_progress": 11,
+    "stories_not_started": 0,
     "criteria_total": 114,
-    "criteria_passed": 86,
-    "points_awarded": 861
+    "criteria_passed": 89,
+    "points_awarded": 872
   },
   "stories": [
     {
@@ -1722,7 +1722,7 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
+        "state": "in_progress",
         "criteria_passed": 0,
         "criteria_total": 3,
         "verified_at": null,
@@ -1760,19 +1760,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "The choice is written down with one paragraph saying why this one before the other three.",
-          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
-        ]
+        "verified_at": "2026-12-18T17:48:46.417Z",
+        "commit_sha": "f7c09bc8ee23a721b4fcb83084e81cf828185855",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/f7c09bc8ee23a721b4fcb83084e81cf828185855",
+        "commit_at": "2026-12-18T17:47:52Z",
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {
@@ -1798,7 +1794,7 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
+        "state": "in_progress",
         "criteria_passed": 0,
         "criteria_total": 3,
         "verified_at": null,
@@ -1832,7 +1828,7 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
+        "state": "in_progress",
         "criteria_passed": 0,
         "criteria_total": 2,
         "verified_at": null,
@@ -1865,7 +1861,7 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
+        "state": "in_progress",
         "criteria_passed": 0,
         "criteria_total": 2,
         "verified_at": null,
@@ -1902,7 +1898,7 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
+        "state": "in_progress",
         "criteria_passed": 0,
         "criteria_total": 3,
         "verified_at": null,
@@ -1940,7 +1936,7 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "not_started",
+        "state": "in_progress",
         "criteria_passed": 0,
         "criteria_total": 3,
         "verified_at": null,
@@ -1984,7 +1980,7 @@
         "verified_at": "2026-11-02T19:55:50.636Z",
         "commit_sha": "b336b03a65686540355b97c07e589eaa107e1a13",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/b336b03a65686540355b97c07e589eaa107e1a13",
-        "commit_at": "2026-11-02T19:55:26Z",
+        "commit_at": "2026-11-05T00:05:14Z",
         "points_awarded": 15,
         "outstanding": []
       }
