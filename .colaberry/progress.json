@@ -1778,15 +1778,15 @@
       "criteria": [
         {
           "text": "The scope sheet names the person who will act on the output, by name rather than by role.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "It states one threshold that decides whether the capability worked.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build.",
-          "passed": false
+          "passed": true
         }
       ],
       "files_touched": [],
