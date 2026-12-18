@@ -63,7 +63,10 @@ test('on the real files, every story that is not verified explains itself: the s
   // gate (platform.GATE.*, added 23 Nov) explains itself too: it clears only when a capability finishes the ladder.
   const isLadderStep = (id: string) => /\.L[0-4]-[A-Z-]+$/.test(id);
   const isGate = (id: string) => id.startsWith('platform.GATE.');
-  const unexplained = open.filter((s: { id: string; disposition: unknown }) => s.disposition === null && !allPassed(s.id) && !isLadderStep(s.id) && !isGate(s.id));
+  // A capability whose ladder steps are open explains itself too: its own criterion is met by finishing those steps
+  // (the 18 Dec sync gave platform.CAP.scheduler_liveness_watch a criterion when its seven steps arrived).
+  const hasLadder = (id: string) => PROGRESS.stories.some((x: { id: string }) => x.id.startsWith(`${id}.L`) && isLadderStep(x.id));
+  const unexplained = open.filter((s: { id: string; disposition: unknown }) => s.disposition === null && !allPassed(s.id) && !isLadderStep(s.id) && !isGate(s.id) && !hasLadder(s.id));
   assert.deepEqual(unexplained.map((s: { id: string }) => s.id), [], 'no unexplained absence');
 });
 
