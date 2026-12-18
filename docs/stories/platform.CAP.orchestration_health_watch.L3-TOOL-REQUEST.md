@@ -4,7 +4,7 @@
 
 File a tool request for this capability, and let it be decided. This is a real governance gate with a real human on the other side of it, not paperwork.
 
-**How to file it.** Open the Change Requests page in the admin and file one against `platform`, the domain you own. It posts to `POST /api/admin/agent-domain-change-requests-mine`. Kesetebirhan Delele or an admin decides it at `POST /api/admin/agent-domain-change-requests/:id/decide`. You cannot decide your own.
+**How to file it.** From your Tab Board: the Enterprise tab, **Ask for a tool or a change**. Claude drafts it from one sentence and you check it before it is filed. (The Change Requests page in the admin files the same request.) It is filed against `platform`, the domain you own, through `POST /api/admin/agent-domain-change-requests-mine`. Ali or Kes decide it (`POST /api/admin/agent-domain-change-requests/:id/decide`, or the same verb from their board); only they grant tools, and you cannot decide your own. If it is sent back, **View request** on the board shows which field is missing: answer it there. (Kesetebirhan Delele owns the domain and sees it too.)
 
 **The tools this capability was recorded as needing**
 - read_agent_registry

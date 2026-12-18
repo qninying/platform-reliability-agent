@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T00:41:07.883Z",
-  "plan_version": 3,
-  "plan_sha256": "3c5dda5557129bccea2c6dc7068b4f001f5de3b38485187c21594189a0b002db",
-  "correlation_id": "406429b3-e53c-44a6-8e33-30e52d237d25",
+  "generated_at": "2026-12-18T14:48:37.510Z",
+  "plan_version": 4,
+  "plan_sha256": "828cfee94020c05b5a96046f78f06d57b9566c4b853683c19f15dc53a1c83dcc",
+  "correlation_id": "fa673925-04d8-4c58-be76-6bff76fb959b",
   "project_id": "9424aa6e-f754-521a-ace7-ae17fb2a5ff4",
   "truth_revision": null,
   "files": [
@@ -12,7 +12,7 @@
     },
     {
       "path": "docs/STORIES.md",
-      "sha256": "85fa589f10f5300db65b778c1d843e36cdaf947ca4a2aa08dafb6c404e998573"
+      "sha256": "09cf1dbd20315a01b743c44d43fea7e5e843cc86d7908898cf77a7716d2583dd"
     },
     {
       "path": "docs/TRACEABILITY.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "docs/stories/platform.CAP.orchestration_health_watch.L0-ASK-FOR-A-SCREEN.md",
-      "sha256": "b9c5b88a0434eda7ed8c9dc81a4b21719b7ed7f0b6cd5fde1e672c8f096ae1c1"
+      "sha256": "620e8251b295c9f82cf3b567dadc5433a0032255411884245f98fce017ee154d"
     },
     {
       "path": "docs/stories/platform.CAP.orchestration_health_watch.L0-CHOOSE.md",
@@ -160,7 +160,7 @@
     },
     {
       "path": "docs/stories/platform.CAP.orchestration_health_watch.L0-SCOPE-SHEET.md",
-      "sha256": "a641e238d9df0fcea824532a7522cd6de05fb9d9528af8fe98b419925c80e089"
+      "sha256": "bc3e8523a91a32664ae8f508d7736a12623b2c73514f8a715e5de594893c7d02"
     },
     {
       "path": "docs/stories/platform.CAP.orchestration_health_watch.L1-BY-HAND.md",
@@ -172,7 +172,7 @@
     },
     {
       "path": "docs/stories/platform.CAP.orchestration_health_watch.L3-TOOL-REQUEST.md",
-      "sha256": "7075a39a8dc7bdbb1300c8266276f7f6f47d4486e4947698b60f561cd0470fb8"
+      "sha256": "5c1cd03ee2f45741ab4c65c13fa9037af96a99d8052f342ebe2924be8357c6d0"
     },
     {
       "path": "docs/stories/platform.CAP.orchestration_health_watch.L4-AGENT-WATCHED.md",
@@ -220,7 +220,35 @@
     },
     {
       "path": "docs/stories/platform.CAP.scheduler_liveness_watch.md",
-      "sha256": "a84dd7e84478acdebbd04d80efac33c43f93ed73c5a0eb7bf4844d370563acd5"
+      "sha256": "42455c574ae404be4de39460dcb942fed3e58dc1c6e06952385c88fc75204112"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN.md",
+      "sha256": "eac044566d67aafbd51ab416588c5061b18222aca52505213c5c6ca256a43df5"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L0-CHOOSE.md",
+      "sha256": "b65a0daab2328bf87ed9486b7865ccbc8895e9d0126a93c7b89a6d94c9299ef6"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET.md",
+      "sha256": "c2365545bf24fc24afd8a67cc63d2f6609ecb228222c0d872d583be7a6b45e63"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L1-BY-HAND.md",
+      "sha256": "8c906352f97452b0d9666ad965a708fc3a5b6bdba12aacdf338a69e40d52573d"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP.md",
+      "sha256": "0f1dd8881a261222c23d2c6657c5c0a8ccac2b7e3af9654ab35828571700cd82"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST.md",
+      "sha256": "6ff23ffeec6f561fd7ae2d4e12c6be57b20e566a8c253a1828b22e1655375903"
+    },
+    {
+      "path": "docs/stories/platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED.md",
+      "sha256": "fcfdbe966c8307d45a74eb205a74b2b1d717dd2f6da12f8193deb4c21b096a66"
     },
     {
       "path": "docs/stories/platform.CAP.scheduler_registration_liveness_probe.md",
@@ -292,11 +320,11 @@
     },
     {
       "path": ".colaberry/plan.json",
-      "sha256": "e4faf56eae4be7df3fef1733a164736d134172a8a1cedae44d3906ef25c4405e"
+      "sha256": "0b1c3d14e8cdd34aa61c60cd04c7d83af50dbfc84f075a98e8bda50835e44f51"
     },
     {
       "path": ".colaberry/progress.json",
-      "sha256": "2730387c52dc89e8f6c225cd0b84f5c9bf9ece8c4c8c28d04fe658973bb8c8f1"
+      "sha256": "bbd90edace1e31541814a5b1cb67e9dfef1df8c4b9e503369817772f732e89a9"
     },
     {
       "path": ".colaberry/profile.json",
@@ -304,7 +332,7 @@
     },
     {
       "path": ".colaberry/agent-domain.json",
-      "sha256": "d12814c5d203376687f5a4990f3e5c9859944a265408f2518539132b6e2d3869"
+      "sha256": "64ddeb033582091b70cea12f83bf86e1c8eabd035ea3d4873711c11528c80c97"
     },
     {
       "path": "docs/stories/STORY-000.md",

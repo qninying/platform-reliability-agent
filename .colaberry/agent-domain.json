@@ -1689,10 +1689,10 @@
     "disclosure": "A criterion counts as passing when it is marked in `.colaberry/progress.json` in this repository. The verifier reads that file on every sync and records what it found. A story showing 0 of N is not a rejection: nothing has been claimed yet.",
     "summary": {
       "stories": 71,
-      "checked": 64,
+      "checked": 71,
       "verified": 59,
-      "awaiting_criteria": 5,
-      "outstanding_criteria": 8
+      "awaiting_criteria": 12,
+      "outstanding_criteria": 28
     },
     "stories": [
       {
@@ -2309,95 +2309,144 @@
         "verification_state": "in_progress",
         "verified": false,
         "criteria_passed": 0,
-        "criteria_total": 0,
+        "criteria_total": 1,
         "reasons": [
-          "This story has no acceptance criteria in the published plan, so there is nothing to verify against."
+          "None of the 1 acceptance criteria are marked as passing yet."
         ],
-        "outstanding": [],
+        "outstanding": [
+          "Every answer cites the ai_agents row and the activity-log rows behind it; an agent with no ai_agents row is reported as unmeasurable rather than omitted or assumed healthy."
+        ],
         "commit_sha": "0af2b51daea0d594d4438684523399c1850cce7c"
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN",
         "title": "Scheduler and agent liveness watch · 0.3 · waiting on the platform",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "reasons": [
+          "None of the 3 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN` trailer (or platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN in the subject line) and push."
+        ],
+        "outstanding": [
+          "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
+          "The request does NOT argue that the capability should exist, because the product already does most of it.",
+          "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs."
+        ],
         "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-CHOOSE",
         "title": "Scheduler and agent liveness watch · 0.1 · pick one from the list",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "reasons": [
+          "None of the 3 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L0-CHOOSE and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L0-CHOOSE` trailer (or platform.CAP.scheduler_liveness_watch.L0-CHOOSE in the subject line) and push."
+        ],
+        "outstanding": [
+          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
+          "The choice is written down with one paragraph saying why this one before the other three.",
+          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
+        ],
         "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET",
         "title": "Scheduler and agent liveness watch · 0.2 · write the scope sheet",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "reasons": [
+          "None of the 3 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET` trailer (or platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET in the subject line) and push."
+        ],
+        "outstanding": [
+          "The scope sheet names the person who will act on the output, by name rather than by role.",
+          "It states one threshold that decides whether the capability worked.",
+          "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build."
+        ],
         "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L1-BY-HAND",
         "title": "Scheduler and agent liveness watch · 1 · do it by hand",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 2,
+        "reasons": [
+          "None of the 2 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L1-BY-HAND and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L1-BY-HAND` trailer (or platform.CAP.scheduler_liveness_watch.L1-BY-HAND in the subject line) and push."
+        ],
+        "outstanding": [
+          "The capability was performed end to end by hand, producing its real outcome on real inputs.",
+          "A run log exists recording the date, the elapsed time, each step actually performed, every judgment call made, and at least one way the recorded workflow differed from what the work was really like."
+        ],
         "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP",
         "title": "Scheduler and agent liveness watch · 2 · do it in the app",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 2,
+        "reasons": [
+          "None of the 2 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP` trailer (or platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP in the subject line) and push."
+        ],
+        "outstanding": [
+          "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
+          "The app route was compared against the step 1 run log, and every difference between them is recorded."
+        ],
         "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST",
         "title": "Scheduler and agent liveness watch · 3 · request the tool",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "reasons": [
+          "None of the 3 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST` trailer (or platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST in the subject line) and push."
+        ],
+        "outstanding": [
+          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
+          "The request cites the step 1 run log and the step 2 result as its evidence.",
+          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
+        ],
         "commit_sha": null
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED",
         "title": "Scheduler and agent liveness watch · 4 · agent does it, watched",
         "status": "not_started",
-        "verification_state": null,
+        "verification_state": "not_started",
         "verified": false,
-        "criteria_passed": null,
-        "criteria_total": null,
-        "reasons": [],
-        "outstanding": [],
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "reasons": [
+          "None of the 3 acceptance criteria are marked as passing yet.",
+          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED` trailer (or platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED in the subject line) and push."
+        ],
+        "outstanding": [
+          "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",
+          "All 10 timers in the answer key match, with zero wrong. Kes and Ali hold the key.",
+          "The totals are compared with the Operations page's 8 December 2026 figures (134 sites, 91 watched by nothing), and every difference is explained."
+        ],
         "commit_sha": null
       },
       {

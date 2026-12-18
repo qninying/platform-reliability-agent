@@ -12,6 +12,8 @@ So the scope sheet answers three questions before anybody writes code:
 
 For `platform.orchestration_health_watch`. If you cannot answer the third question, say so plainly here rather than inventing a metric that happens to be available.
 
+When it is written, file it from your Tab Board (Enterprise tab, **Ask for a tool or a change**) so the hand-off is recorded on the request instead of in an email.
+
 This step belongs to one capability and runs in its place in the path. A later step opened before its predecessor is finished is the thing the path exists to prevent -- say so and go back rather than working ahead.
 
 **Release:** autonomy:R0 · Legacy migration plan (weeks 0–0)

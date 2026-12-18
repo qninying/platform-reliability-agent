@@ -1,6 +1,6 @@
 # Platform Automation & Reliability — Stories
 
-64 stories across 1 releases, walking-skeleton first:
+71 stories across 1 releases, walking-skeleton first:
 the earliest release proves the thinnest end-to-end path including the trust
 spine, and later releases stack features on top of something already working.
 
@@ -65,6 +65,13 @@ system rather than a part of it.
 - **[platform.CAP.runtime_threat_and_access_watch](stories/platform.CAP.runtime_threat_and_access_watch.md)** — Runtime threat and access-control watch
 - **[platform.CAP.schedule_governance_live_reload](stories/platform.CAP.schedule_governance_live_reload.md)** — Schedule governance and live reload
 - **[platform.CAP.scheduler_liveness_watch](stories/platform.CAP.scheduler_liveness_watch.md)** — Scheduler and agent liveness watch
+- **[platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN](stories/platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN.md)** — Scheduler and agent liveness watch · 0.3 · waiting on the platform
+- **[platform.CAP.scheduler_liveness_watch.L0-CHOOSE](stories/platform.CAP.scheduler_liveness_watch.L0-CHOOSE.md)** — Scheduler and agent liveness watch · 0.1 · pick one from the list
+- **[platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET](stories/platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET.md)** — Scheduler and agent liveness watch · 0.2 · write the scope sheet
+- **[platform.CAP.scheduler_liveness_watch.L1-BY-HAND](stories/platform.CAP.scheduler_liveness_watch.L1-BY-HAND.md)** — Scheduler and agent liveness watch · 1 · do it by hand
+- **[platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP](stories/platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP.md)** — Scheduler and agent liveness watch · 2 · do it in the app
+- **[platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST](stories/platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST.md)** — Scheduler and agent liveness watch · 3 · request the tool
+- **[platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED](stories/platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED.md)** — Scheduler and agent liveness watch · 4 · agent does it, watched
 - **[platform.CAP.scheduler_registration_liveness_probe](stories/platform.CAP.scheduler_registration_liveness_probe.md)** — Scheduler registration liveness probe
 - **[platform.CAP.schema_drift_detection](stories/platform.CAP.schema_drift_detection.md)** — Schema drift detection between environments
 - **[platform.CAP.security_oversight_rollup](stories/platform.CAP.security_oversight_rollup.md)** — Security oversight rollup

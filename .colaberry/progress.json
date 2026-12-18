@@ -2,12 +2,12 @@
   "schema_version": 2,
   "project": "Platform Automation & Reliability",
   "totals": {
-    "stories_total": 64,
+    "stories_total": 71,
     "stories_verified": 59,
     "stories_submitted": 0,
     "stories_in_progress": 5,
-    "stories_not_started": 0,
-    "criteria_total": 94,
+    "stories_not_started": 7,
+    "criteria_total": 114,
     "criteria_passed": 86,
     "points_awarded": 861
   },
@@ -1674,8 +1674,13 @@
     {
       "id": "platform.CAP.scheduler_liveness_watch",
       "release": "autonomy:R0",
-      "acceptance_total": 0,
-      "criteria": [],
+      "acceptance_total": 1,
+      "criteria": [
+        {
+          "text": "Every answer cites the ai_agents row and the activity-log rows behind it; an agent with no ai_agents row is reported as unmeasurable rather than omitted or assumed healthy.",
+          "passed": false
+        }
+      ],
       "files_touched": [],
       "tests_added": [],
       "notes": null,
@@ -1683,13 +1688,271 @@
       "verification": {
         "state": "in_progress",
         "criteria_passed": 0,
-        "criteria_total": 0,
+        "criteria_total": 1,
         "verified_at": null,
         "commit_sha": "0af2b51daea0d594d4438684523399c1850cce7c",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/0af2b51daea0d594d4438684523399c1850cce7c",
         "commit_at": "2026-11-24T21:25:02Z",
         "points_awarded": null,
-        "outstanding": []
+        "outstanding": [
+          "Every answer cites the ai_agents row and the activity-log rows behind it; an agent with no ai_agents row is reported as unmeasurable rather than omitted or assumed healthy."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN",
+      "release": "autonomy:R0",
+      "acceptance_total": 3,
+      "criteria": [
+        {
+          "text": "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
+          "passed": false
+        },
+        {
+          "text": "The request does NOT argue that the capability should exist, because the product already does most of it.",
+          "passed": false
+        },
+        {
+          "text": "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
+          "The request does NOT argue that the capability should exist, because the product already does most of it.",
+          "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L0-CHOOSE",
+      "release": "autonomy:R0",
+      "acceptance_total": 3,
+      "criteria": [
+        {
+          "text": "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
+          "passed": false
+        },
+        {
+          "text": "The choice is written down with one paragraph saying why this one before the other three.",
+          "passed": false
+        },
+        {
+          "text": "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
+          "The choice is written down with one paragraph saying why this one before the other three.",
+          "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET",
+      "release": "autonomy:R0",
+      "acceptance_total": 3,
+      "criteria": [
+        {
+          "text": "The scope sheet names the person who will act on the output, by name rather than by role.",
+          "passed": false
+        },
+        {
+          "text": "It states one threshold that decides whether the capability worked.",
+          "passed": false
+        },
+        {
+          "text": "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "The scope sheet names the person who will act on the output, by name rather than by role.",
+          "It states one threshold that decides whether the capability worked.",
+          "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L1-BY-HAND",
+      "release": "autonomy:R0",
+      "acceptance_total": 2,
+      "criteria": [
+        {
+          "text": "The capability was performed end to end by hand, producing its real outcome on real inputs.",
+          "passed": false
+        },
+        {
+          "text": "A run log exists recording the date, the elapsed time, each step actually performed, every judgment call made, and at least one way the recorded workflow differed from what the work was really like.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 2,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "The capability was performed end to end by hand, producing its real outcome on real inputs.",
+          "A run log exists recording the date, the elapsed time, each step actually performed, every judgment call made, and at least one way the recorded workflow differed from what the work was really like."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP",
+      "release": "autonomy:R0",
+      "acceptance_total": 2,
+      "criteria": [
+        {
+          "text": "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
+          "passed": false
+        },
+        {
+          "text": "The app route was compared against the step 1 run log, and every difference between them is recorded.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 2,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
+          "The app route was compared against the step 1 run log, and every difference between them is recorded."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST",
+      "release": "autonomy:R0",
+      "acceptance_total": 3,
+      "criteria": [
+        {
+          "text": "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
+          "passed": false
+        },
+        {
+          "text": "The request cites the step 1 run log and the step 2 result as its evidence.",
+          "passed": false
+        },
+        {
+          "text": "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
+          "The request cites the step 1 run log and the step 2 result as its evidence.",
+          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
+        ]
+      }
+    },
+    {
+      "id": "platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED",
+      "release": "autonomy:R0",
+      "acceptance_total": 3,
+      "criteria": [
+        {
+          "text": "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",
+          "passed": false
+        },
+        {
+          "text": "All 10 timers in the answer key match, with zero wrong. Kes and Ali hold the key.",
+          "passed": false
+        },
+        {
+          "text": "The totals are compared with the Operations page's 8 December 2026 figures (134 sites, 91 watched by nothing), and every difference is explained.",
+          "passed": false
+        }
+      ],
+      "files_touched": [],
+      "tests_added": [],
+      "notes": null,
+      "updated_at": null,
+      "verification": {
+        "state": "not_started",
+        "criteria_passed": 0,
+        "criteria_total": 3,
+        "verified_at": null,
+        "commit_sha": null,
+        "commit_url": null,
+        "commit_at": null,
+        "points_awarded": null,
+        "outstanding": [
+          "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",
+          "All 10 timers in the answer key match, with zero wrong. Kes and Ali hold the key.",
+          "The totals are compared with the Operations page's 8 December 2026 figures (134 sites, 91 watched by nothing), and every difference is explained."
+        ]
       }
     },
     {

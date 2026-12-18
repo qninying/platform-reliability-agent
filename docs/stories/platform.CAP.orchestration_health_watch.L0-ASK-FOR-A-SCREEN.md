@@ -8,6 +8,8 @@ What you owe is a request that is BUILDABLE, which means naming the screen and t
 
 For `platform.orchestration_health_watch`. Do NOT write a scope sheet for this: a scope sheet argues that something should exist, and most of this already does.
 
+File it from your Tab Board (Enterprise tab, **Ask for a tool or a change**, as a change) and put the request id in your 20-what-is-missing.md. **View request** shows where it stands.
+
 While you wait, start another candidate. Four run in parallel for exactly this reason.
 
 This step belongs to one capability and runs in its place in the path. A later step opened before its predecessor is finished is the thing the path exists to prevent -- say so and go back rather than working ahead.
