@@ -1744,15 +1744,15 @@
       "criteria": [
         {
           "text": "One candidate was chosen from a list of four, and the record names which of the four sources it came from.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The choice is written down with one paragraph saying why this one before the other three.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The candidate was run past the product front door and the answer is recorded as one of in_app, partly, api_only or not_built, with the feature it matched when it matched one.",
-          "passed": false
+          "passed": true
         }
       ],
       "files_touched": [],

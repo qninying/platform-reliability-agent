@@ -55,3 +55,26 @@ Between the two reads the unwatched timers grew from 84 to 91, so the gap is get
 
 So the next step is not a build request for the whole thing: the screen and the detector exist. What remains is the
 coverage gap, listed in section 2 of the R0 definition.
+
+## 4. Filed under this capability's own step 0.1 (18 Dec)
+
+This choice was made on 2 Dec under `platform.CAP.orchestration_health_watch.L0-CHOOSE`, because that was the only
+step 0.1 story then. The platform opened this capability's own steps on 17 Dec, and A.M. ruled the same day that the
+2 Dec work goes under `platform.CAP.scheduler_liveness_watch.L0-CHOOSE`. The choice and the reasons in sections 1
+and 2 are unchanged. The candidate list was rechecked in the 18 Dec sync (`fba1121`): still the same four
+candidates, all labelled source research.
+
+**Front door, rechecked 18 Dec. Answer: still partly.** Matched feature: System > Platform Operations
+(`/admin/system/operations`), Fleet tab. Read only; nothing was changed. The page reads: "171 scheduled agents in
+the registry, 133 of them reporting and 38 silent about themselves for 30 days. 145 timers in the source, 92 of them
+watched by nothing." The same three rows are red "Has not fired": CommercializationWeeklyReport (registry Mondays at
+08:15), WeeklyStrategicBriefing (Mondays at 07:45, override) and WorkforceResearchDirector (Sundays at 07:00). The
+untracked-timers list still proposes a row, enabled off, for each timer that has none.
+
+| Read | Scheduled agents | Silent 30 days | Timers in source | Watched by nothing |
+|---|---|---|---|---|
+| 24 Nov | 151 | 31 | 122 | 84 |
+| 2 Dec | 156 | 31 | 130 | 91 |
+| 18 Dec | 171 | 38 | 145 | 92 |
+
+The gap is still open and growing: 23 more timers in the source since 24 Nov, and 8 more watched by nothing.
