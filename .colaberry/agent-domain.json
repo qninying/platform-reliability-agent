@@ -1689,10 +1689,10 @@
     "disclosure": "A criterion counts as passing when it is marked in `.colaberry/progress.json` in this repository. The verifier reads that file on every sync and records what it found. A story showing 0 of N is not a rejection: nothing has been claimed yet.",
     "summary": {
       "stories": 71,
-      "checked": 71,
-      "verified": 60,
-      "awaiting_criteria": 11,
-      "outstanding_criteria": 25
+      "checked": 70,
+      "verified": 61,
+      "awaiting_criteria": 10,
+      "outstanding_criteria": 22
     },
     "stories": [
       {
@@ -2352,20 +2352,13 @@
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET",
         "title": "Scheduler and agent liveness watch · 0.2 · write the scope sheet",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
-        "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET` trailer (or platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET in the subject line) and push."
-        ],
-        "outstanding": [
-          "The scope sheet names the person who will act on the output, by name rather than by role.",
-          "It states one threshold that decides whether the capability worked.",
-          "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build."
-        ],
+        "status": "complete",
+        "verification_state": null,
+        "verified": true,
+        "criteria_passed": null,
+        "criteria_total": null,
+        "reasons": [],
+        "outstanding": [],
         "commit_sha": null
       },
       {

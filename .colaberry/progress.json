@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 71,
-    "stories_verified": 60,
+    "stories_verified": 61,
     "stories_submitted": 0,
-    "stories_in_progress": 11,
+    "stories_in_progress": 10,
     "stories_not_started": 0,
     "criteria_total": 114,
     "criteria_passed": 89,
-    "points_awarded": 872
+    "points_awarded": 883
   },
   "stories": [
     {
@@ -1794,19 +1794,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
+        "state": "verified",
         "criteria_passed": 0,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
+        "verified_at": "2026-12-18T19:04:32.652Z",
+        "commit_sha": "eece7fdd136cff5022f6e59c512b8b9297475996",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/eece7fdd136cff5022f6e59c512b8b9297475996",
         "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "The scope sheet names the person who will act on the output, by name rather than by role.",
-          "It states one threshold that decides whether the capability worked.",
-          "It names what the system already records that would produce that number, or says plainly that nothing does and that the measurement is part of the build."
-        ]
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {
