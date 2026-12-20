@@ -1706,15 +1706,15 @@
       "criteria": [
         {
           "text": "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The request does NOT argue that the capability should exist, because the product already does most of it.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs.",
-          "passed": false
+          "passed": true
         }
       ],
       "files_touched": [],
