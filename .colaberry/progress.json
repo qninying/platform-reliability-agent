@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 71,
-    "stories_verified": 61,
+    "stories_verified": 63,
     "stories_submitted": 0,
-    "stories_in_progress": 10,
+    "stories_in_progress": 8,
     "stories_not_started": 0,
     "criteria_total": 114,
-    "criteria_passed": 89,
-    "points_awarded": 883
+    "criteria_passed": 95,
+    "points_awarded": 905
   },
   "stories": [
     {
@@ -1722,19 +1722,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
-          "The request does NOT argue that the capability should exist, because the product already does most of it.",
-          "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs."
-        ]
+        "verified_at": "2026-12-20T15:13:44.027Z",
+        "commit_sha": "b1947415eb736e2d564d7ebff6cabddea550ddb1",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/b1947415eb736e2d564d7ebff6cabddea550ddb1",
+        "commit_at": "2026-12-20T15:13:19Z",
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {
@@ -1795,12 +1791,12 @@
       "updated_at": null,
       "verification": {
         "state": "verified",
-        "criteria_passed": 0,
+        "criteria_passed": 3,
         "criteria_total": 3,
         "verified_at": "2026-12-18T19:04:32.652Z",
         "commit_sha": "eece7fdd136cff5022f6e59c512b8b9297475996",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/eece7fdd136cff5022f6e59c512b8b9297475996",
-        "commit_at": null,
+        "commit_at": "2026-12-18T19:02:46Z",
         "points_awarded": 11,
         "outstanding": []
       }
@@ -1824,18 +1820,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
+        "state": "verified",
         "criteria_passed": 0,
         "criteria_total": 2,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
+        "verified_at": "2026-12-20T18:09:03.727Z",
+        "commit_sha": "e55824d321be04f2559cb27b0eb4ba5d314025a2",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/e55824d321be04f2559cb27b0eb4ba5d314025a2",
         "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "The capability was performed end to end by hand, producing its real outcome on real inputs.",
-          "A run log exists recording the date, the elapsed time, each step actually performed, every judgment call made, and at least one way the recorded workflow differed from what the work was really like."
-        ]
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {

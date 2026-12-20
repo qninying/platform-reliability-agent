@@ -1699,9 +1699,9 @@
     "summary": {
       "stories": 71,
       "checked": 70,
-      "verified": 61,
-      "awaiting_criteria": 10,
-      "outstanding_criteria": 22
+      "verified": 63,
+      "awaiting_criteria": 8,
+      "outstanding_criteria": 17
     },
     "stories": [
       {
@@ -2330,21 +2330,14 @@
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN",
         "title": "Scheduler and agent liveness watch · 0.3 · waiting on the platform",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN` trailer (or platform.CAP.scheduler_liveness_watch.L0-ASK-FOR-A-SCREEN in the subject line) and push."
-        ],
-        "outstanding": [
-          "A change request exists against this domain naming the screen or the ruling needed, and the route it would live at.",
-          "The request does NOT argue that the capability should exist, because the product already does most of it.",
-          "A second candidate was started while this one waits, so the builder is not idle on a decision that is not theirs."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "b1947415eb736e2d564d7ebff6cabddea550ddb1"
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-CHOOSE",
@@ -2362,30 +2355,24 @@
         "story_id": "platform.CAP.scheduler_liveness_watch.L0-SCOPE-SHEET",
         "title": "Scheduler and agent liveness watch · 0.2 · write the scope sheet",
         "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
+        "criteria_total": 3,
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "eece7fdd136cff5022f6e59c512b8b9297475996"
+      },
+      {
+        "story_id": "platform.CAP.scheduler_liveness_watch.L1-BY-HAND",
+        "title": "Scheduler and agent liveness watch · 1 · do it by hand",
+        "status": "complete",
         "verification_state": null,
         "verified": true,
         "criteria_passed": null,
         "criteria_total": null,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": null
-      },
-      {
-        "story_id": "platform.CAP.scheduler_liveness_watch.L1-BY-HAND",
-        "title": "Scheduler and agent liveness watch · 1 · do it by hand",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
-        "criteria_total": 2,
-        "reasons": [
-          "None of the 2 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L1-BY-HAND and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L1-BY-HAND` trailer (or platform.CAP.scheduler_liveness_watch.L1-BY-HAND in the subject line) and push."
-        ],
-        "outstanding": [
-          "The capability was performed end to end by hand, producing its real outcome on real inputs.",
-          "A run log exists recording the date, the elapsed time, each step actually performed, every judgment call made, and at least one way the recorded workflow differed from what the work was really like."
-        ],
         "commit_sha": null
       },
       {
