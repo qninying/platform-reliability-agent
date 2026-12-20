@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 71,
-    "stories_verified": 63,
+    "stories_verified": 64,
     "stories_submitted": 0,
-    "stories_in_progress": 8,
+    "stories_in_progress": 7,
     "stories_not_started": 0,
     "criteria_total": 114,
-    "criteria_passed": 95,
-    "points_awarded": 905
+    "criteria_passed": 99,
+    "points_awarded": 916
   },
   "stories": [
     {
@@ -1821,12 +1821,12 @@
       "updated_at": null,
       "verification": {
         "state": "verified",
-        "criteria_passed": 0,
+        "criteria_passed": 2,
         "criteria_total": 2,
         "verified_at": "2026-12-20T18:09:03.727Z",
         "commit_sha": "e55824d321be04f2559cb27b0eb4ba5d314025a2",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/e55824d321be04f2559cb27b0eb4ba5d314025a2",
-        "commit_at": null,
+        "commit_at": "2026-12-20T18:08:32Z",
         "points_awarded": 11,
         "outstanding": []
       }
@@ -1850,18 +1850,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 2,
         "criteria_total": 2,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
-          "The app route was compared against the step 1 run log, and every difference between them is recorded."
-        ]
+        "verified_at": "2026-12-20T20:31:21.027Z",
+        "commit_sha": "4f9f2e1258319a106cd083732bc5f3b11002d9b7",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/4f9f2e1258319a106cd083732bc5f3b11002d9b7",
+        "commit_at": "2026-12-20T20:30:54Z",
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {

@@ -1698,10 +1698,10 @@
     "disclosure": "A criterion counts as passing when it is marked in `.colaberry/progress.json` in this repository. The verifier reads that file on every sync and records what it found. A story showing 0 of N is not a rejection: nothing has been claimed yet.",
     "summary": {
       "stories": 71,
-      "checked": 70,
-      "verified": 63,
-      "awaiting_criteria": 8,
-      "outstanding_criteria": 17
+      "checked": 71,
+      "verified": 64,
+      "awaiting_criteria": 7,
+      "outstanding_criteria": 15
     },
     "stories": [
       {
@@ -2367,31 +2367,25 @@
         "story_id": "platform.CAP.scheduler_liveness_watch.L1-BY-HAND",
         "title": "Scheduler and agent liveness watch · 1 · do it by hand",
         "status": "complete",
-        "verification_state": null,
+        "verification_state": "verified",
         "verified": true,
-        "criteria_passed": null,
-        "criteria_total": null,
+        "criteria_passed": 2,
+        "criteria_total": 2,
         "reasons": [],
         "outstanding": [],
-        "commit_sha": null
+        "commit_sha": "e55824d321be04f2559cb27b0eb4ba5d314025a2"
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP",
         "title": "Scheduler and agent liveness watch · 2 · do it in the app",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 2,
         "criteria_total": 2,
-        "reasons": [
-          "None of the 2 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP` trailer (or platform.CAP.scheduler_liveness_watch.L2-IN-THE-APP in the subject line) and push."
-        ],
-        "outstanding": [
-          "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
-          "The app route was compared against the step 1 run log, and every difference between them is recorded."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "4f9f2e1258319a106cd083732bc5f3b11002d9b7"
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST",
