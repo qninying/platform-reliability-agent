@@ -1838,11 +1838,11 @@
       "criteria": [
         {
           "text": "The same outcome was produced a second time using only the product, with no agent, no script and no direct database edit -- or the exact step that made this impossible is written down as a named gap.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The app route was compared against the step 1 run log, and every difference between them is recorded.",
-          "passed": false
+          "passed": true
         }
       ],
       "files_touched": [],
