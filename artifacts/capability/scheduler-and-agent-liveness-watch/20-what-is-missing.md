@@ -38,3 +38,21 @@ It does not ask for the capability to exist: most of it already does. It asks wh
 **Incident trace and error triage** (Ellis task 3). The failure set was started on 14 Dec from the Failures tab on
 the same page: 90 days of failures read, one entry confirmed (a Reese code error, run `7a14c151`). It was proposed
 to K.D. on the Tab Board on 15 Dec with Cron health alerting.
+
+## The ruling (21 Dec)
+
+A.M. ruled on 21 Dec, 10:18 AM CT: **no**. A page someone has to open does not count as telling K.D. He asked for
+two additions before the request goes further: how first-seen dates get recorded, since the Fleet tab holds only
+today's figures, and how K.D. is told without opening the page.
+
+Q.N. replied on the request the same day:
+
+1. **First-seen dates:** a daily snapshot at a fixed time writes one row per timer (date, timer or "unnamed", call
+   site, watched or not) and, for registry rows, whether the row went silent. First seen is the first snapshot date
+   a timer shows as unwatched or a row as silent. A missed day makes the next snapshot record "on or before" that
+   date, never a guessed one. Read only.
+2. **Telling K.D.:** a weekly Monday email built from the snapshot, listing timers newly unwatched, rows newly
+   silent and any that recovered, each with timer, call site and first-seen date. It is sent even when nothing is
+   new, so a missing email shows the job itself has stopped. The Fleet tab stays as the full list.
+
+Whether a newly unwatched timer matters, and what to do about it, stays with K.D. The request is back with A.M.
