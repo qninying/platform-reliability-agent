@@ -1595,18 +1595,18 @@
         "id": "3c247412-ec82-4d63-ae7b-7ce65fad9850",
         "kind": "change",
         "title": "Ali: rule whether the Platform Operations Fleet tab counts as telling Kes when a timer goes unwatched, and if not, add a read-only \"New sinc",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-20T01:15:46.047Z",
-        "approved_at": null,
+        "approved_at": "2026-12-21T17:12:12.876Z",
         "declined_reason": null
       },
       {
         "id": "4f0c8e76-2b5c-41c5-9cea-376f1a60f5a3",
         "kind": "change",
         "title": "Kes & Ali: Please send back my 3 capability cards; Message buttons don't work in Tab Board 1.99.0",
-        "status": "submitted",
+        "status": "approved",
         "requested_at": "2026-12-17T23:28:24.818Z",
-        "approved_at": null,
+        "approved_at": "2026-12-21T17:16:31.338Z",
         "declined_reason": null
       },
       {
@@ -1889,9 +1889,11 @@
         "verified": true,
         "criteria_passed": 1,
         "criteria_total": 1,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "3612aca5818e327c14e7651567a8839eb9c1a21d"
+        "commit_sha": "d267672c3611d398d51fc1b16435e78cc5ae0b45"
       },
       {
         "story_id": "platform.CAP.dead_letter_capture",
