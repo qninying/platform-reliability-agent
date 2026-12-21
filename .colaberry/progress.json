@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 71,
-    "stories_verified": 64,
+    "stories_verified": 65,
     "stories_submitted": 0,
-    "stories_in_progress": 7,
+    "stories_in_progress": 6,
     "stories_not_started": 0,
     "criteria_total": 114,
-    "criteria_passed": 99,
-    "points_awarded": 916
+    "criteria_passed": 102,
+    "points_awarded": 927
   },
   "stories": [
     {
@@ -1884,19 +1884,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
-        "points_awarded": null,
-        "outstanding": [
-          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ]
+        "verified_at": "2026-12-20T20:38:22.677Z",
+        "commit_sha": "8eb29850372d4a53809cec39543f76d97d2cb59b",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/8eb29850372d4a53809cec39543f76d97d2cb59b",
+        "commit_at": "2026-12-20T20:38:05Z",
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {
@@ -1926,9 +1922,9 @@
         "criteria_passed": 0,
         "criteria_total": 3,
         "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
+        "commit_sha": "04d450084c6a9c1985dc08f98bb435377176ebd1",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/04d450084c6a9c1985dc08f98bb435377176ebd1",
+        "commit_at": "2026-12-20T20:45:30Z",
         "points_awarded": null,
         "outstanding": [
           "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",

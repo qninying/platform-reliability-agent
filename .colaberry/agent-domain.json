@@ -1699,9 +1699,9 @@
     "summary": {
       "stories": 71,
       "checked": 71,
-      "verified": 64,
-      "awaiting_criteria": 7,
-      "outstanding_criteria": 15
+      "verified": 65,
+      "awaiting_criteria": 6,
+      "outstanding_criteria": 12
     },
     "stories": [
       {
@@ -2199,9 +2199,11 @@
         "verified": true,
         "criteria_passed": 1,
         "criteria_total": 1,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "b519ce648c8a80d7dd3f8aa923cbc9a3f27710f6"
+        "commit_sha": "76a41d35bf94f37486ec52ac29a682dd9994537b"
       },
       {
         "story_id": "platform.CAP.production_deploy_review_and_approval",
@@ -2390,21 +2392,14 @@
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST",
         "title": "Scheduler and agent liveness watch · 3 · request the tool",
-        "status": "in_progress",
-        "verification_state": "in_progress",
-        "verified": false,
-        "criteria_passed": 0,
+        "status": "complete",
+        "verification_state": "verified",
+        "verified": true,
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST` trailer (or platform.CAP.scheduler_liveness_watch.L3-TOOL-REQUEST in the subject line) and push."
-        ],
-        "outstanding": [
-          "A change request for a tool exists against this domain, filed by the builder, naming the tool, its scope, what it must never touch, and who approves a run.",
-          "The request cites the step 1 run log and the step 2 result as its evidence.",
-          "A named human other than the builder has recorded a decision on it. A decline counts; an undecided request does not."
-        ],
-        "commit_sha": null
+        "reasons": [],
+        "outstanding": [],
+        "commit_sha": "8eb29850372d4a53809cec39543f76d97d2cb59b"
       },
       {
         "story_id": "platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED",
@@ -2415,15 +2410,14 @@
         "criteria_passed": 0,
         "criteria_total": 3,
         "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED and changes a file. Commit your work with a `Story: platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED` trailer (or platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED in the subject line) and push."
+          "None of the 3 acceptance criteria are marked as passing yet."
         ],
         "outstanding": [
           "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",
           "All 10 timers in the answer key match, with zero wrong. Kes and Ali hold the key.",
           "The totals are compared with the Operations page's 8 December 2026 figures (134 sites, 91 watched by nothing), and every difference is explained."
         ],
-        "commit_sha": null
+        "commit_sha": "04d450084c6a9c1985dc08f98bb435377176ebd1"
       },
       {
         "story_id": "platform.CAP.scheduler_registration_liveness_probe",
@@ -2485,9 +2479,11 @@
         "verified": true,
         "criteria_passed": 1,
         "criteria_total": 1,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "c97bff6dda4163bb42e423e7601fc7adf65d319c"
+        "commit_sha": "5ca2e3e940a98c048535efa454e93b7a994a6b3a"
       },
       {
         "story_id": "platform.CAP.system_health_probe_and_alerting",
