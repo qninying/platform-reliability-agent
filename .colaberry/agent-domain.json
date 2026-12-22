@@ -26,9 +26,11 @@
     "autonomy_level_set_by": null,
     "tools_granted": [
       "read_curriculum_health_snapshots",
-      "read_timer_registry_entry"
+      "read_run_failure",
+      "read_timer_registry_entry",
+      "read_timer_run_history"
     ],
-    "tools_granted_count": 2
+    "tools_granted_count": 4
   },
   "capabilities": [
     {
@@ -1625,6 +1627,15 @@
         "status": "approved",
         "requested_at": "2026-11-23T15:52:35.224Z",
         "approved_at": "2026-12-01T05:04:41.244Z",
+        "declined_reason": null
+      },
+      {
+        "id": "6595d0ee-0eea-4e4d-a402-5c93c533e914",
+        "kind": "change",
+        "title": "Kes: please sign off one curriculum health run so we can check the record",
+        "status": "submitted",
+        "requested_at": "2026-12-21T21:14:07.352Z",
+        "approved_at": null,
         "declined_reason": null
       },
       {
