@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isTimerWatched, confirmLiveSelection, fromToolOutput, ToolOutputError, type RegistryRead, type RegistryEntry, type ToolOutput } from '../src/capabilities/timerWatched.ts';
+import { isTimerWatched, notAScheduleCautions, confirmLiveSelection, fromToolOutput, ToolOutputError, type RegistryRead, type RegistryEntry, type ToolOutput } from '../src/capabilities/timerWatched.ts';
 import type { TimerRow } from '../src/capabilities/agentEnableDisableControl.ts';
 
 // Made-up timers and rows. Wiring follows the platform rules pinned in timerWatched.ts; no name, schedule or
@@ -180,4 +180,39 @@ test('never-run rule: a watched answer with a schedule says lateness needs a rec
   }
   const none = isTimerWatched('Alpha', TIMERS, read('Alpha', entry('Alpha', { schedule: null })));
   assert.ok(!none.limits.some((l) => /never run/.test(l)));
+});
+
+// Task 1 key item 7 (K.D. 28 Dec): a fast loop in a hand-run script gets a caution that it may not be a schedule.
+// Made-up sites shaped like the generated timer list; the verdict must not change.
+test('a sub-second loop in a script keeps its verdict and carries both not-a-schedule cautions', () => {
+  const ref = 'backend/src/scripts/drill/exampleDrill.ts:12';
+  const a = isTimerWatched(ref, [timer(ref, '50 ms', ref, [])], null);
+  assert.equal(a.verdict, 'not_watched');
+  assert.equal(a.reason, 'no_row_records_its_runs');
+  assert.equal(a.limits.length, 2);
+  assert.match(a.limits[0], /script a person runs by hand/);
+  assert.match(a.limits[1], /every 50 ms.*not a schedule/);
+});
+
+test('a one-minute interval in a service is a real monitor and gets no not-a-schedule caution', () => {
+  const ref = 'backend/src/services/exampleMonitor.ts:30';
+  const a = isTimerWatched(ref, [timer(ref, '60000 ms', ref, [])], null);
+  assert.equal(a.verdict, 'not_watched');
+  assert.deepEqual(a.limits, []);
+});
+
+test('boundaries: 999 ms is cautioned, 1000 ms is not, and a cron or non-literal schedule never is', () => {
+  const at = (schedule: string) => notAScheduleCautions({ schedule, ref: 'backend/src/services/x.ts:1' });
+  assert.equal(at('999 ms').length, 1);
+  assert.deepEqual(at('1000 ms'), []);
+  assert.deepEqual(at('*/5 * * * *'), []);
+  assert.deepEqual(at('not a literal'), []);
+  assert.deepEqual(at(''), []);
+});
+
+test('a script site with a cron schedule still gets the hand-run caution, and the caution is the same on a second call', () => {
+  const t = { schedule: '0 3 * * *', ref: 'backend/src/scripts/nightly.ts:5' };
+  const first = notAScheduleCautions(t);
+  assert.equal(first.length, 1);
+  assert.deepEqual(notAScheduleCautions(t), first);
 });

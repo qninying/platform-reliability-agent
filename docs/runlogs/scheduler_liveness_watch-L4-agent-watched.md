@@ -84,8 +84,12 @@ rule sent with the key on 14 Dec).
 | 10 | AICOOStrategicCycle | Watched, judged against the override, naming both | Watched for lateness only; "runs 0,30 * * * * per override; registry says the same" | Yes |
 
 **10 of 10 verdicts match, 0 wrong.** One gap is stated rather than rounded up: on #7 Ellis gives the right verdict
-but not the flag the key asks for. Ellis has no rule for "this is a one-off wait, not a schedule", and the same
-applies to other script delays such as `launchSafety.ts:326` (60000 ms).
+but not the flag the key asks for. Ellis had no rule for "this loop may not be a schedule". The site is a 50 ms
+`setInterval` inside a drill script a person runs by hand. The same applies to the two voice load-test loops
+(`loadRun.ts:54`, 100 ms; `syntheticCall.ts:85`, 20 ms). A one-minute interval in a service, such as
+`launchSafety.ts:326` (60000 ms), is a real monitor and is not one of these. **Fixed after the run** as a separate
+change with tests: Ellis now adds a caution (verdict unchanged) for sites in `backend/src/scripts/` or repeating
+faster than once a second (`notAScheduleCautions` in `src/capabilities/timerWatched.ts`).
 
 Status: **confirmed by K.D., 28 Dec:** he checked the run log against his copy of the key, all 10 match, and the only thing missing is the rollback drill caution. He agreed to leave it as a known limit for this run, with the fix made as a separate change with its own test.
 

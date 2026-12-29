@@ -171,6 +171,22 @@ function cite(read: RegistryRead | null): WatchedAnswer['cites'] {
   return out;
 }
 
+// Cautions for a site that may not be a schedule at all (task 1 key item 7, K.D. 28 Dec: the rollback drill's
+// 50 ms loop). The verdict never changes; the caution sits in `limits` so the count is not silently altered.
+// Two signs, read from the source inventory only: the site is in backend/src/scripts/ (scripts a person runs by
+// hand, so the loop repeats only while that script runs), or it repeats faster than once a second (a test or
+// load loop; no scheduled job runs that often). A one-minute interval in a service is a real monitor and is
+// not flagged.
+const SCRIPTS_DIR = 'backend/src/scripts/';
+const SUB_SECOND_MS = 1000;
+export function notAScheduleCautions(t: Pick<TimerRow, 'schedule' | 'ref'>): string[] {
+  const out: string[] = [];
+  if (t.ref.startsWith(SCRIPTS_DIR)) out.push(`this site is in a script a person runs by hand (${SCRIPTS_DIR}), so it repeats only while that script runs; it is likely not a scheduled job`);
+  const ms = /^(\d+) ms$/.exec(t.schedule);
+  if (ms && Number(ms[1]) < SUB_SECOND_MS) out.push(`it repeats every ${ms[1]} ms, faster than any scheduled job runs; it is likely a test or load loop, not a schedule`);
+  return out;
+}
+
 // Answers task 1 for one timer. `timers` is every timer the source inventory found under this name (one row
 // can carry several timers, so a name alone is not a timer); `ref` picks one when there are several.
 export function isTimerWatched(name: string, timers: TimerRow[], read: RegistryRead | null, ref?: string): WatchedAnswer {
@@ -179,7 +195,8 @@ export function isTimerWatched(name: string, timers: TimerRow[], read: RegistryR
     timer: name, ref: t?.ref ?? ref ?? null, facts_from: read?.source ?? null, read_at: read?.read_at ?? null, pinned_at: PINNED_AT,
   });
   const answer = (t: TimerRow | null, verdict: Verdict, reason: Reason, says: string, row: string | null, limits: string[] = []): WatchedAnswer => ({
-    ...base(t), verdict, reason, says, row_the_check_reads: row, schedule: scheduleView(t?.schedule ?? null, read), limits, cites: cite(read),
+    ...base(t), verdict, reason, says, row_the_check_reads: row, schedule: scheduleView(t?.schedule ?? null, read),
+    limits: [...(t ? notAScheduleCautions(t) : []), ...limits], cites: cite(read),
   });
 
   if (mine.length === 0) {
