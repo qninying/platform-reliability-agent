@@ -1883,9 +1883,11 @@
         "verified": true,
         "criteria_passed": 1,
         "criteria_total": 1,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "61f68b1e4db4ed0f987bb0b309e21b852565265d"
+        "commit_sha": "ece5f6cc50c7a852665b3c7a2bb9f09fc7f39ad1"
       },
       {
         "story_id": "platform.CAP.cron_run_instrumentation",
@@ -1947,9 +1949,11 @@
         "verified": true,
         "criteria_passed": 1,
         "criteria_total": 1,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
-        "commit_sha": "af4740161759074c6cabea98d3c6243ddc9f815d"
+        "commit_sha": "279489b8e5b33f8827a26d5cfe8a705725737d3f"
       },
       {
         "story_id": "platform.CAP.deploy_verification_evidence",
@@ -2078,7 +2082,9 @@
         "verified": true,
         "criteria_passed": 1,
         "criteria_total": 1,
-        "reasons": [],
+        "reasons": [
+          "Verified, and it stays verified — the current read of your repo no longer shows it complete. Verification is recorded here on the platform, not in your repo, so nothing you do to the repo can take it away."
+        ],
         "outstanding": [],
         "commit_sha": "cdec00f207965cb4bdfd698ed4fdff70ddd62927"
       },
@@ -2191,15 +2197,14 @@
         "criteria_passed": 0,
         "criteria_total": 3,
         "reasons": [
-          "None of the 3 acceptance criteria are marked as passing yet.",
-          "No commit in the repo names platform.CAP.orchestration_health_watch.L4-AGENT-WATCHED and changes a file. Commit your work with a `Story: platform.CAP.orchestration_health_watch.L4-AGENT-WATCHED` trailer (or platform.CAP.orchestration_health_watch.L4-AGENT-WATCHED in the subject line) and push."
+          "None of the 3 acceptance criteria are marked as passing yet."
         ],
         "outstanding": [
           "Every answer cites the orchestration_health snapshot rows it was derived from, including their scan_timestamp; no answer is produced for a window with no snapshot.",
           "The agent produced the same outcome as the step 1 run log, on the same inputs, including the exceptions recorded there.",
           "Every run in the evidence window was approved by a named human before it took effect, and the record shows who."
         ],
-        "commit_sha": null
+        "commit_sha": "a6831562f9ff2c455d39de3e1aa4e5f9cfaff591"
       },
       {
         "story_id": "platform.CAP.platform_bug_fix_dispatch",

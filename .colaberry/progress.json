@@ -1289,9 +1289,9 @@
         "criteria_passed": 0,
         "criteria_total": 3,
         "verified_at": null,
-        "commit_sha": null,
-        "commit_url": null,
-        "commit_at": null,
+        "commit_sha": "a6831562f9ff2c455d39de3e1aa4e5f9cfaff591",
+        "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/a6831562f9ff2c455d39de3e1aa4e5f9cfaff591",
+        "commit_at": "2026-12-29T14:35:56Z",
         "points_awarded": null,
         "outstanding": [
           "Every answer cites the orchestration_health snapshot rows it was derived from, including their scan_timestamp; no answer is produced for a window with no snapshot.",
