@@ -1,6 +1,6 @@
 # Run log: Curriculum content health scan, step 4 (agent does it, watched)
 
-> **DRAFT, not committed.** Do not commit until at least one run is signed off and Q.N. says go.
+> **Status (30 Dec 2026): step 4 is open.** 4 of the 10 runs needed are signed off by K.D.
 
 Story: `platform.CAP.orchestration_health_watch.L4-AGENT-WATCHED`. Capability titled "Curriculum content health scan".
 Accountable human: K.D. Rung: **autonomy:R0** (agent runs the tool, a named human approves every run).

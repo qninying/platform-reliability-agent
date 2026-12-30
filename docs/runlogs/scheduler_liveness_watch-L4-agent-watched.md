@@ -1,7 +1,7 @@
 # Run log: Scheduler and agent liveness watch, step 4 (agent does it, watched)
 
-> **DRAFT, not committed.** Do not commit until K.D. and A.M. have these results (they have held the key since
-> 14 Dec) and Q.N. says go.
+> **Status (30 Dec 2026): step 4 is open.** K.D. confirmed the score on 28 Dec: all 10 key timers match. The runs are
+> not signed off yet (section 5).
 
 Story: `platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED`. Ellis task 1: "Is this timer watched by the
 15-minute failure check?" Accountable human: K.D. Rung: **autonomy:R0** (the agent runs the tool, a named human
