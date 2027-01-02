@@ -1621,6 +1621,15 @@
         "declined_reason": null
       },
       {
+        "id": "60158deb-954c-40dc-954c-881c981b85fe",
+        "kind": "change",
+        "title": "Ali: Open the Ellis task 2 story and settle three answers before the first run",
+        "status": "submitted",
+        "requested_at": "2027-01-02T01:14:41.347Z",
+        "approved_at": null,
+        "declined_reason": null
+      },
+      {
         "id": "64c609ba-ff15-4726-ba97-73af6ccfc0ce",
         "kind": "change",
         "title": "View-only access to Curriculum Health and the Orchestration Health agent page",
