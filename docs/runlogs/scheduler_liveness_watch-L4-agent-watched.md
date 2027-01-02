@@ -1,7 +1,8 @@
 # Run log: Scheduler and agent liveness watch, step 4 (agent does it, watched)
 
-> **Status (30 Dec 2026): step 4 is open.** K.D. confirmed the score on 28 Dec: all 10 key timers match. The runs are
-> not signed off yet (section 5).
+> **Status (1 Jan 2027): run and signed off.** Ellis made every run itself in one batch on 31 Dec. K.D. signed the batch
+> and the two runs it does not cover on 1 Jan: 10 of 10 key timers, none wrong (section 5). Sections 1 to 4 describe
+> the hand-made runs of 20 to 26 Dec, which the batch was compared with.
 
 Story: `platform.CAP.scheduler_liveness_watch.L4-AGENT-WATCHED`. Ellis task 1: "Is this timer watched by the
 15-minute failure check?" Accountable human: K.D. Rung: **autonomy:R0** (the agent runs the tool, a named human
@@ -14,7 +15,7 @@ approves every run).
 | Run-day commit | Platform `1d42568f6` (sitting began 20 Dec). Platform main `19cc9dacb` (26 Dec) also covered, see section 4 |
 | Sitting | Three sittings by Q.N.: 20 Dec 5:18 to 5:43 PM CT (runs 1 to 80); 21 Dec from 7:00 PM CT (81 to 160); 26 Dec from 9:47 AM CT (161 to 213) |
 | Runs recorded | 218 by Q.N., all `ok`: 213 used, 3 typo names, 2 repeats (the newest run of a name is used) |
-| Runs signed off | **0 of 218** (every run's `review` is empty in the export, 26 Dec) |
+| Runs signed off | The 31 Dec batch (213 runs, one sign-off) and 2 of the 218 hand-made runs (ArchitectureAgent, AuditAgent), by K.D. on 1 Jan 2027. The other 216 hand-made runs are unsigned: they are the comparison, not the evidence |
 | Answer key | Frozen 13 Dec 2026, sha256 `8ff7adaa...` (checked unchanged 26 Dec); sent to K.D. and A.M. on 14 Dec |
 
 ## 1. How the run was done
@@ -120,13 +121,29 @@ nothing**, which is what the page showed on 18 Dec.
 Checked from the platform source (`fleetService.ts:59-65`, `buildFleet.ts:189-194` and `:298-305` at `1d42568f6`;
 `timerScan.ts` at `5b1f77d`, `1d42568f6` and `19cc9dacb`) and Ellis's 213 production reads, not from the page.
 
-Status: **every difference explained on this reading.** K.D. judges it.
+Status: **every difference explained.** The same comparison at the batch's commit is in section 5, which K.D. signed on 1 Jan.
 
 ## 5. R0: every run approved by a named human
 
-**Not met.** None of the 218 runs is signed off. The story's rung needs a named person to approve each run, and this
-sitting produced 213 runs. K.D. (28 Dec) is asking A.M. how the runs should be signed off; this is not the final
-task 1 sign-off yet.
+**Met, 1 Jan 2027.** A.M. ruled on 29 Dec that the agent makes the runs itself, in one batch, with one named sign-off
+for the batch (platform PR #5021, live 31 Dec).
+
+| | |
+|---|---|
+| Batch | `67c21935-d0cf-4e16-a4b9-424eb3ccd3e6`, 31 Dec 2026, 11:24 AM CT, started by Q.N., run by Ellis |
+| Commit recorded | Platform `1c922dfe5` |
+| Runs | 213 of 213, no failed reads, about 5 seconds |
+| Answers | 270 timers (120 registry, 96 named sites, 54 unnamed sites): 145 watched, 124 not watched, 1 cannot tell (DeptCampaignPerformanceAgent, the exception in section 2) |
+| Against the hand-made runs | Same verdict and reason for all 268 timers answered before. One schedule differs: MayaExplorerAutoApprove changed in the code from `*/5 8-18 * * *` to `* 8-18 * * *` and is still watched |
+| New since 26 Dec | 2 named timers, SynapseConnectPrepare and MayaExplorerAutoApproveEvening, both watched |
+| Against the Operations page | Exact: 152 sites, 92 watched by nothing. From 8 Dec (134 / 91), 18 sites were added: 17 named and watched, 1 unnamed and not watched |
+| Key timers in the batch | 8 of 10, all matching; the rollback drill caution (#7) now shows |
+| Key timers not in the batch | ArchitectureAgent and AuditAgent: no timer in the source runs them, so the batch has no lookup for them. A.M. decided on 30 Dec to sign Q.N.'s hand-made runs of 26 Dec (9:55 and 9:56 AM CT) instead of changing the code |
+| Signed off | K.D., 1 Jan 2027, 1:07 PM CT, from their own login (the page shows "Batch signed off by kes@colaberry.com"), after checking the batch against their copy of the key: the batch and both runs, recorded as "matches" (platform PR #5063). Result: 10 of 10, none wrong |
+
+**How the comparison was done:** the batch's saved report was compared with the 26 Dec answers by a script that pairs
+timers by name and schedule (unnamed ones by file and schedule) and lists every difference. Its 16 tests mostly plant
+one fault each and check that it is reported.
 
 ## 6. What Ellis reports (facts; whether each matters is a person's call)
 
@@ -155,4 +172,4 @@ nothing, ran nothing and switched nothing off.
 ## Files (private, kept out of the repo)
 
 Run list, sitting checklist, the three exports, the reads, both sets of answers and the criterion 3 working are in
-`private/runlogs/` (2026-12-20 to 2026-12-26).
+`private/runlogs/` (2026-12-20 to 2026-12-26), with the batch report (2026-12-31) and the comparison script.

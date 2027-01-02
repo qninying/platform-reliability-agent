@@ -1902,15 +1902,15 @@
       "criteria": [
         {
           "text": "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "All 10 timers in the answer key match, with zero wrong. Kes and Ali hold the key.",
-          "passed": false
+          "passed": true
         },
         {
           "text": "The totals are compared with the Operations page's 8 December 2026 figures (134 sites, 91 watched by nothing), and every difference is explained.",
-          "passed": false
+          "passed": true
         }
       ],
       "files_touched": [],
