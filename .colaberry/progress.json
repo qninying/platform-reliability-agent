@@ -3,13 +3,13 @@
   "project": "Platform Automation & Reliability",
   "totals": {
     "stories_total": 71,
-    "stories_verified": 65,
+    "stories_verified": 66,
     "stories_submitted": 0,
-    "stories_in_progress": 6,
+    "stories_in_progress": 5,
     "stories_not_started": 0,
     "criteria_total": 114,
-    "criteria_passed": 102,
-    "points_awarded": 927
+    "criteria_passed": 105,
+    "points_awarded": 938
   },
   "stories": [
     {
@@ -1918,19 +1918,15 @@
       "notes": null,
       "updated_at": null,
       "verification": {
-        "state": "in_progress",
-        "criteria_passed": 0,
+        "state": "verified",
+        "criteria_passed": 3,
         "criteria_total": 3,
-        "verified_at": null,
+        "verified_at": "2027-01-02T00:45:30.705Z",
         "commit_sha": "04d450084c6a9c1985dc08f98bb435377176ebd1",
         "commit_url": "https://github.com/qninying/platform-reliability-agent/commit/04d450084c6a9c1985dc08f98bb435377176ebd1",
         "commit_at": "2026-12-20T20:45:30Z",
-        "points_awarded": null,
-        "outstanding": [
-          "Every timer in the platform source at the commit of the run day gets one answer: each registry timer, each named call site and each unnamed call site. The run records the commit. Each named timer is read with one read_timer_registry_entry run, and timers that share a row share that run. Unnamed timers are answered without a tool call.",
-          "All 10 timers in the answer key match, with zero wrong. Kes and Ali hold the key.",
-          "The totals are compared with the Operations page's 8 December 2026 figures (134 sites, 91 watched by nothing), and every difference is explained."
-        ]
+        "points_awarded": 11,
+        "outstanding": []
       }
     },
     {
